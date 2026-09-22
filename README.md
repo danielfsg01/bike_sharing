@@ -54,3 +54,7 @@ Dados públicos do desafio [Bike Sharing Demand](https://www.kaggle.com/c/bike-s
 **7.Observações**
 
 - Como o conjunto de teste original faz parte de uma competição do Kaggle (sem rótulos disponíveis), o próprio conjunto de treino foi dividido em treino/teste para avaliação do modelo.
+
+**8.Próximos Passos**
+- Season foi usada em código bruto. Uma melhoria futura seria testar One-hot-encoding ou codificação cíclica;
+- Weather também foi utilizada em código bruto. Uma melhoria futura seria testar One-hot-encoding ou codificação cíclica.

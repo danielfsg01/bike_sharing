@@ -1,1 +1,6 @@
 *Zone.Identifier*
+*.csv*
+__pycache__/
+*.pyc
+.venv/
+data/
