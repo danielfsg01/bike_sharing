@@ -1,5 +1,7 @@
-# Use a mesma versão de Python do ambiente em que o modelo foi treinado.
-ARG PYTHON_VERSION=3.11
+# Python 3.12+ é exigido pelo xgboost>=3.3 (ver requirements.txt). Não use
+# 3.11 ou anterior: o pip não encontra pacote pré-compilado de xgboost nessas
+# versões e a build falha.
+ARG PYTHON_VERSION=3.12
 FROM python:${PYTHON_VERSION}-slim
 
 ENV PYTHONUNBUFFERED=1 \
